@@ -6,11 +6,15 @@ Configurazioni Cisco IOS per una rete scolastica segmentata in VLAN, con routing
 
 Il progetto separa il traffico di segreteria, laboratori, rete Wi-Fi e server. Lo switch centrale trasporta le VLAN verso il router R1 tramite un trunk 802.1Q; R1 gestisce il routing inter-VLAN e il collegamento seriale con R2. OSPF area 0 distribuisce le rotte tra i due router.
 
+Pagina visiva e interattiva su GitHub Pages: https://pakotocci-ux.github.io/rete-scolastica-cisco/
+
 ## Struttura del repository
 
 ```text
 rete-scolastica-cisco/
 ├── README.md
+├── docs/
+│   └── index.md
 └── configurazioni/
     ├── switch-core.cfg
     ├── router-r1.cfg
