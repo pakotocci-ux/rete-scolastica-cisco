@@ -83,3 +83,7 @@ Le ACL sono da applicare su R1:
 - Collegamento seriale punto-punto
 
 > Le configurazioni sono pensate per un ambiente di laboratorio o didattico. Prima dell'uso su apparati reali occorre adattare interfacce, indirizzi IP e politiche di sicurezza alla rete effettiva.
+
+## Copyright e utilizzo
+
+© 2026 Pasquale Tocci. Tutti i diritti riservati. Il codice è pubblicato esclusivamente per consultazione e presentazione del portfolio; copia, modifica, distribuzione e riutilizzo richiedono autorizzazione scritta. Vedi il file LICENSE.
