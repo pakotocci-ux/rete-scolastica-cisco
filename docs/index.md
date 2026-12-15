@@ -229,6 +229,7 @@ color:var(--text)!important; text-decoration:none!important; box-shadow:var(--sh
 </section>
 
 <p class="footer-note">Progetto didattico Cisco IOS · Le configurazioni vanno adattate prima dell’uso su apparati reali.</p>
+<p class="footer-note">© 2026 Pasquale Tocci. Tutti i diritti riservati. Copia, modifica e riutilizzo richiedono autorizzazione scritta.</p>
 
 <script>
 const vlans = [
